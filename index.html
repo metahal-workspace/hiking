@@ -366,9 +366,6 @@
     .walk-share-cowell .walk-share-row { flex-wrap: nowrap; align-items: center; }
     .walk-share-cowell .walk-qr-block { flex: 1 1 0; max-width: 216px; }
     .walk-share-cowell .walk-meeting-group { flex: 3 1 0; }
-    .walk-share-circle .walk-share-row { align-items: center; }
-    .walk-share-actions { display: grid; gap: 8px; flex: 1 1 240px; align-content: center; }
-    .walk-share-actions .popup-link { justify-content: center; }
     .meeting-photo { display: block; width: 100%; padding: 0; border: 1px solid var(--line); background: var(--paper-2); cursor: zoom-in; aspect-ratio: 4 / 3; overflow: hidden; }
     .meeting-photo img { width: 100%; height: 100%; display: block; object-fit: cover; }
     .meeting-photo:focus-visible { outline: 2px solid var(--forest); outline-offset: 2px; }
@@ -424,11 +421,6 @@
       .walk-share-cowell .walk-qr-block { max-width: none; }
       .walk-share-cowell .walk-qr-block .qr-frame { width: 100%; min-height: 0; aspect-ratio: 1 / 1; }
       .walk-share-cowell .qr-caption { font-size: .68rem; line-height: 1.3; }
-      .walk-share-circle .walk-share-row { flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 12px; }
-      .walk-share-circle .walk-qr-block { flex: 1 1 0; max-width: 216px; }
-      .walk-share-circle .walk-qr-block .qr-frame { width: 100%; min-height: 0; aspect-ratio: 1 / 1; }
-      .walk-share-circle .qr-caption { font-size: .68rem; line-height: 1.3; }
-      .walk-share-actions { flex: 1 1 0; }
     }
     @media (max-width: 520px) {
       .page { width: calc(100% - 24px); }
@@ -484,7 +476,7 @@
   <main>
     <section id="mainHero" class="page hero">
       <div class="hero-copy">
-        <div id="heroKicker" class="countline">14 outings · 2024–2026</div>
+        <div id="heroKicker" class="countline">15 outings · 2024–2026</div>
         <h1 data-en="Alliance Francaise Nature Walks" data-fr="Randonnées Nature de l’Alliance Française">Alliance Francaise Nature Walks</h1>
         <p id="heroSubtitle" class="lead">A bilingual field guide to the hikes organized by the Alliance in the Bay Area</p>
       </div>
@@ -512,7 +504,7 @@
     <section class="page" aria-labelledby="journeyTitle">
       <div class="section-head">
         <h2 id="journeyTitle" data-en="Past Hikes" data-fr="Randonnées passées">Past Hikes</h2>
-        <span id="resultCount" aria-live="polite">14 hikes</span>
+        <span id="resultCount" aria-live="polite">15 hikes</span>
       </div>
       <div id="hikeList" class="hike-list"></div>
       <div id="noResults" class="empty no-results" data-en="No hikes match this search." data-fr="Aucune randonnée ne correspond à cette recherche.">No hikes match this search.</div>
@@ -528,7 +520,7 @@
       <div class="candidates-intro">
         <h2 id="upcomingTitle" data-en="Upcoming walks" data-fr="Randonnées à venir">Upcoming walks</h2>
         <div>
-          <p data-en="Seven walks are next on the Alliance programme, one a month from December to June. Each now has a confirmed date — open its details page for the meeting point, what to bring and the full trail information." data-fr="Sept randonnées sont au programme de l’Alliance, une par mois de décembre à juin. Chacune a désormais une date confirmée — ouvrez sa page de détails pour le point de rendez-vous, la liste à apporter et toutes les informations sur le parcours.">Seven walks are next on the Alliance programme, one a month from December to June. Each now has a confirmed date — open its details page for the meeting point, what to bring and the full trail information.</p>
+          <p data-en="Six walks are next on the Alliance programme, one a month from January to June. Each now has a confirmed date — open its details page for the meeting point, what to bring and the full trail information." data-fr="Six randonnées sont au programme de l’Alliance, une par mois de janvier à juin. Chacune a désormais une date confirmée — ouvrez sa page de détails pour le point de rendez-vous, la liste à apporter et toutes les informations sur le parcours.">Six walks are next on the Alliance programme, one a month from January to June. Each now has a confirmed date — open its details page for the meeting point, what to bring and the full trail information.</p>
         </div>
       </div>
       <div id="upcomingList" class="hike-list"></div>
@@ -795,6 +787,15 @@
         parking:{en:"Day-use parking is $10 per vehicle ($9 for seniors 62+). The small lot fills by 10 AM on weekends — the free Graham Hill pullout is an alternative.",fr:"Le stationnement de jour coûte 10 $ par véhicule (9 $ pour les 62 ans et plus). Le petit parking se remplit dès 10 h le week-end — l’aire d’arrêt gratuite de Graham Hill est une alternative."},
         picnic:{en:"Yes — a picnic area is near the San Lorenzo River, with a smaller picnic stop reported about halfway around the grove loop.",fr:"Oui — une aire se trouve près de la San Lorenzo River, avec une petite halte signalée à mi-chemin de la boucle des séquoias."},
         alltrails:"https://www.alltrails.com/en-gb/trail/us/california/redwood-grove-loop-trail-and-cowell-highlights-loop", maps:"https://www.google.com/maps/search/?api=1&query=Henry%20Cowell%20Redwoods%20State%20Park%2C%20101%20N%20Big%20Trees%20Park%20Rd%2C%20Felton%2C%20CA", official:"https://www.parks.ca.gov/?page_id=546"
+      },
+      {
+        n:15, date:"Dec. 26", park:"Joseph D Grant", fullPark:"Joseph D Grant County Park, San Jose", repeat:false, level:"moderate",
+        route:"Circle Corral and Bass Lake Loop", distance:"4.4 mi / 7.1 km", duration:"2 h", elevation:"499 ft / 152 m",
+        difficulty:{en:"Moderate",fr:"Modérée"}, image:"assets/inline-b3e7ee79f2cacca4.jpg", alt:"A pond among scattered oaks on the Bass Lake Loop in Joseph D Grant County Park", credit:"Komoot", creditUrl:"https://www.komoot.com/smarttour/e1308369252/boucle-du-bass-lake-joseph-d-grant-county-park",
+        highlights:{en:"Bass Lake, open oak grassland and wide Halls Valley views.",fr:"Bass Lake, prairies ouvertes plantées de chênes et vastes vues sur Halls Valley."},
+        parking:{en:"Paid parking at the main entrance, 18405 Mt Hamilton Rd, San Jose — $6 day-use vehicle fee.",fr:"Stationnement payant à l’entrée principale, 18405 Mt Hamilton Rd, San Jose — 6 $ par véhicule à la journée."},
+        picnic:{en:"Yes — picnic at the Stockman's Picnic Area.",fr:"Oui — pique-nique à l’aire Stockman's Picnic Area."},
+        alltrails:"https://www.alltrails.com/en-gb/explore/trail/us/california/circle-corral-and-bass-lake-loop", maps:"https://www.google.com/maps/search/?api=1&query=Joseph%20D%20Grant%20County%20Park%2C%2018405%20Mt%20Hamilton%20Rd%2C%20San%20Jose%2C%20CA", official:"https://parks.sccgov.org/santa-clara-county-parks/joseph-d-grant-county-park"
       }
     ];
 
@@ -997,7 +998,8 @@
       {en:"December often turns Monte Bello green, sharpening the contrast between open ridge views and the sheltered creek forest below.",fr:"En décembre, Monte Bello reverdit souvent, accentuant le contraste entre les vues dégagées des crêtes et la forêt abritée près du ruisseau."},
       {en:"This open foothill circuit is defined by rolling grasslands, scattered oaks and uninterrupted sky; spring is especially rewarding for green slopes and wildflowers.",fr:"Ce circuit ouvert des contreforts se distingue par ses prairies ondulantes, ses chênes dispersés et son ciel immense; le printemps est particulièrement beau pour les pentes vertes et les fleurs sauvages."},
       {en:"The sculpted sandstone and tafoni formations make this short woodland loop feel geological and dramatic despite its modest distance.",fr:"Les grès sculptés et les formations de tafoni donnent à cette courte boucle forestière un caractère géologique spectaculaire malgré sa faible distance."},
-      {en:"A walk among old-growth redwoods: the Redwood Grove loop passes fairy rings and ‘The Giant’, with the quirky albino ‘Phantom of the Forest’ along the way.",fr:"Une balade parmi les séquoias anciens : la boucle de Redwood Grove passe par les cercles de fées et « The Giant », avec l’étrange séquoia albinos « Phantom of the Forest »."}
+      {en:"A walk among old-growth redwoods: the Redwood Grove loop passes fairy rings and ‘The Giant’, with the quirky albino ‘Phantom of the Forest’ along the way.",fr:"Une balade parmi les séquoias anciens : la boucle de Redwood Grove passe par les cercles de fées et « The Giant », avec l’étrange séquoia albinos « Phantom of the Forest »."},
+      {en:"The first of two visits to Grant Ranch, on the lake side of the park: a loop past Bass Lake through open oak country in the hills below Mount Hamilton.",fr:"Première de deux visites au Grant Ranch, côté lac : une boucle passant par Bass Lake dans un paysage ouvert de chênes, dans les collines au pied du mont Hamilton."}
     ];
     hikes.forEach((hike, index) => { hike.editorial = pastEditorial[index]; });
     hikes.reverse();
@@ -1088,26 +1090,6 @@
     };
     const meetingTime = {en: "10 AM – 1 PM", fr: "10h – 13h"};
     const upcoming = [
-      {
-        id: "circle-corral-bass-lake", park: "Joseph D Grant County Park", fullPark: "Joseph D Grant County Park, San Jose",
-        date: {en: "Sun Dec 13, 2026", fr: "dim. 13 déc. 2026"}, level: "moderate",
-        route: "Circle Corral and Bass Lake Loop", distance: "4.4 mi / 7.1 km", duration: "2 h", elevation: "499 ft / 152 m",
-        difficulty: {en: "Moderate", fr: "Modérée"},
-        image: "assets/inline-b3e7ee79f2cacca4.jpg", alt: "A pond among scattered oaks on the Bass Lake Loop in Joseph D Grant County Park", credit: "Komoot", creditUrl: "https://www.komoot.com/smarttour/e1308369252/boucle-du-bass-lake-joseph-d-grant-county-park",
-        editorial: {en: "First of two visits to Grant Ranch, on the lake side of the park: a loop past Bass Lake through open oak country, rated 4.6 stars on AllTrails.", fr: "Première de deux visites au Grant Ranch, côté lac : une boucle passant par Bass Lake dans un paysage ouvert de chênes, notée 4,6 étoiles sur AllTrails."},
-        description: {en: "This loop combines the Circle Corral Trail with the shore of Bass Lake, crossing the open grassland and oak woodland of Joseph D Grant County Park, in the hills east of San Jose below Mount Hamilton.", fr: "Cette boucle associe le sentier Circle Corral aux rives de Bass Lake, à travers prairies ouvertes et chênaies du parc Joseph D Grant, dans les collines à l’est de San Jose, au pied du mont Hamilton."},
-        highlights: {en: "Bass Lake, open oak grassland and wide Halls Valley views.", fr: "Bass Lake, prairies ouvertes plantées de chênes et vastes vues sur Halls Valley."},
-        parking: {en: "Paid parking at the main entrance, 18405 Mt Hamilton Rd, San Jose — $6 day-use vehicle fee.", fr: "Stationnement payant à l’entrée principale, 18405 Mt Hamilton Rd, San Jose — 6 $ par véhicule à la journée."},
-        picnic: {en: "Yes — picnic at the Stockman's Picnic Area.", fr: "Oui — pique-nique à l’aire Stockman's Picnic Area."},
-        meetingPoint: {en: "In front of the Rose Garden building, Joseph D Grant County Park, San Jose", fr: "Devant le bâtiment de la Rose Garden, Joseph D Grant County Park, San José"},
-        time: {en: "10:00 AM – 1:00 PM", fr: "10 h 00 – 13 h 00"},
-        meetingTime: {en: "9:45–10:00 AM — departure 10:00 AM sharp", fr: "9 h 45 – 10 h 00 — départ à 10 h 00 précises"},
-        bring: {en: "Plenty of water; a picnic lunch; layered clothing; sun protection; sturdy walking shoes.", fr: "Beaucoup d’eau ; un pique-nique ; des vêtements en couches ; protection solaire ; de bonnes chaussures de marche."},
-        contribution: {en: "$10 contribution for non-members, $5 for members.", fr: "Participation de 10 $ pour les non-membres, 5 $ pour les membres."},
-        alltrails: "https://www.alltrails.com/en-gb/explore/trail/us/california/circle-corral-and-bass-lake-loop",
-        maps: "https://www.google.com/maps/search/?api=1&query=Joseph%20D%20Grant%20County%20Park%2C%2018405%20Mt%20Hamilton%20Rd%2C%20San%20Jose%2C%20CA",
-        official: "https://parks.sccgov.org/santa-clara-county-parks/joseph-d-grant-county-park", coords: [37.34147, -121.71967]
-      },
       {
         id: "los-cerritos-calero", park: "Calero County Park", fullPark: "Calero County Park, San Jose",
         date: {en: "Sun Jan 10, 2027", fr: "dim. 10 janv. 2027"}, level: "easy",
@@ -1482,6 +1464,36 @@
             {label: "Participation", text: "une participation de 10 $ pour les non-membres, 5 $ pour les membres, était demandée."}
           ]
         }
+      },
+      15: {
+        slug: "circle-corral-bass-lake",
+        eventPage: "https://www.afscv.org/event-rsvp/nature-walk-circle-corral-and-bass-lake-loop/",
+        date: {en: "Sun Dec 13, 2026", fr: "dim. 13 déc. 2026"},
+        meetingTime: {en: "10:00 AM – 1:00 PM", fr: "10 h 00 – 13 h 00"},
+        meetingPoint: {en: "In front of the Rose Garden building, Joseph D Grant County Park, San Jose", fr: "Devant le bâtiment de la Rose Garden, Joseph D Grant County Park, San José"},
+        intro: {en: "This walk took place on Sunday, December 13, 2026, at Joseph D Grant County Park in San Jose. After meeting in front of the Rose Garden building, the group looped past Bass Lake through the open oak grassland of Halls Valley, below Mount Hamilton, and finished with a picnic at the Stockman's Picnic Area.", fr: "Cette marche a eu lieu le dimanche 13 décembre 2026 au parc Joseph D Grant, à San Jose. Après un rendez-vous devant le bâtiment de la Rose Garden, le groupe a bouclé la boucle passant par Bass Lake, à travers les prairies ouvertes plantées de chênes de Halls Valley, au pied du mont Hamilton, avant un pique-nique à l’aire Stockman's Picnic Area."},
+        detailSections: {
+          en: [
+            {label: "Date", text: "Sunday, December 13, 2026"},
+            {label: "Meeting point", text: "In front of the Rose Garden building, Joseph D Grant County Park, San Jose — meet at 9:45–10:00 AM"},
+            {label: "Departure", text: "10:00 AM sharp"},
+            {label: "The trail", text: "Circle Corral and Bass Lake Loop: 4.4 mi / 7.1 km, 499 ft / 152 m of elevation, about 2 hours at a moderate pace, combining the Circle Corral Trail with the shore of Bass Lake through open grassland and oak woodland."},
+            {label: "Parking", text: "Paid parking at the main entrance, 18405 Mt Hamilton Rd, San Jose — $6 day-use vehicle fee."},
+            {label: "What to bring", text: "Plenty of water; a picnic lunch; layered clothing; sun protection; sturdy walking shoes."},
+            {label: "Picnic", text: "at the Stockman's Picnic Area, after the loop."},
+            {label: "Contribution", text: "a $10 contribution for non-members, $5 for members, was requested."}
+          ],
+          fr: [
+            {label: "Date", text: "Dimanche 13 décembre 2026"},
+            {label: "Point de rendez-vous", text: "Devant le bâtiment de la Rose Garden, Joseph D Grant County Park, San José — rendez-vous à 9 h 45 – 10 h 00"},
+            {label: "Départ", text: "10 h 00 précises"},
+            {label: "Le parcours", text: "Boucle Circle Corral et Bass Lake : 4,4 mi / 7,1 km, 499 pi / 152 m de dénivelé, environ 2 heures à un rythme modéré, associant le sentier Circle Corral aux rives de Bass Lake, à travers prairies ouvertes et chênaies."},
+            {label: "Stationnement", text: "Stationnement payant à l’entrée principale, 18405 Mt Hamilton Rd, San Jose — 6 $ par véhicule à la journée."},
+            {label: "À apporter", text: "Beaucoup d’eau ; un pique-nique ; des vêtements en couches ; protection solaire ; de bonnes chaussures de marche."},
+            {label: "Pique-nique", text: "à l’aire Stockman's Picnic Area, après la boucle."},
+            {label: "Participation", text: "une participation de 10 $ pour les non-membres, 5 $ pour les membres, était demandée."}
+          ]
+        }
       }
     };
     const pastWalks = hikes.filter(hike => pastWalkDetails[hike.n]).map(hike => Object.assign({}, hike, pastWalkDetails[hike.n], {id: pastWalkDetails[hike.n].slug, walkKind: "past"}));
@@ -1503,7 +1515,8 @@
       "Huddart County Park": [37.43928, -122.29189],
       "Pearson-Arastradero Preserve": [37.38712, -122.17382],
       "Castle Rock State Park": [37.23366, -122.11013],
-      "Henry Cowell Redwoods State Park, Felton": [37.04209, -122.0686]
+      "Henry Cowell Redwoods State Park, Felton": [37.04209, -122.0686],
+      "Joseph D Grant County Park, San Jose": [37.34147, -121.71967]
     };
     hikes.forEach(hike => {
       hike.coords = coordsByPark[hike.fullPark];
@@ -1842,21 +1855,7 @@
                 </div>
                 <figcaption><span>${t('Meeting point','Point de rendez-vous')}</span><small>${escapeHtml(h.meetingPoint[currentLang])}</small><small><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a></small></figcaption>
               </figure>`;
-      const isCircleCorralShare = h.id === 'circle-corral-bass-lake';
-      const shareBlockHtml = isCircleCorralShare ? `
-          <div class="walk-share walk-share-circle">
-            <h3>${t('Take it with you','Emportez le lien')}</h3>
-            <div class="walk-share-row">
-              <div class="walk-qr-block">
-                <div id="walkQr" class="qr-frame" aria-label="QR code for the trail link"></div>
-                <p class="qr-caption">${t('Scan to open the trail link','Scannez pour ouvrir le lien du sentier')}</p>
-              </div>
-              <div class="walk-share-actions">
-                <a class="popup-link primary" href="sms:?&body=${encodeURIComponent(smsText)}">${t('Text it to yourself','Envoyez-le par SMS')}</a>
-                <button class="popup-link" type="button" data-copy-link>${t('Copy link','Copier le lien')}</button>
-              </div>
-            </div>
-          </div>` : `
+      const shareBlockHtml = `
           <div class="walk-share${h.id === 'henry-cowell-redwoods' ? ' walk-share-cowell' : ''}">
             <h3>${t('Take it with you','Emportez le lien')}</h3>
             <div class="dialog-actions">
@@ -2002,7 +2001,14 @@
     }
     function applyRoute() {
       const match = window.location.hash.match(/^#\/(upcoming|past)\/([a-z0-9-]+)$/);
-      const hike = match ? (match[1] === 'past' ? pastWalks : upcoming).find(item => item.id === match[2]) : null;
+      let hike = match ? (match[1] === 'past' ? pastWalks : upcoming).find(item => item.id === match[2]) : null;
+      if (match && !hike && match[1] === 'upcoming') {
+        // Walks that have taken place move to Past; keep their old Upcoming URL working.
+        hike = pastWalks.find(item => item.id === match[2]) || null;
+        if (hike) {
+          try { history.replaceState(null, '', '#/past/' + hike.id); } catch (error) { /* keep the old URL */ }
+        }
+      }
       if (hike) {
         showWalkPage(hike);
       } else if (walkMode) {
@@ -2456,7 +2462,7 @@
           setHeroMedia(candidates[futureHeroIndex], true);
         }, 5000);
       } else {
-        document.getElementById('heroKicker').textContent = t('14 outings · 2024–2026','14 sorties · 2024–2026');
+        document.getElementById('heroKicker').textContent = t('15 outings · 2024–2026','15 sorties · 2024–2026');
         document.getElementById('heroSubtitle').textContent = t('A bilingual field guide to the hikes organized by the Alliance in the Bay Area','Un guide bilingue des randonnées organisées par l’Alliance dans la baie de San Francisco');
         setHeroMedia(pastHero, false);
       }
